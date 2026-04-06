@@ -1,0 +1,12 @@
+E:\projects\Api\Task Management\Shared\bin\Debug\net9.0\Shared.deps.json
+E:\projects\Api\Task Management\Shared\bin\Debug\net9.0\Shared.dll
+E:\projects\Api\Task Management\Shared\bin\Debug\net9.0\Shared.pdb
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.AssemblyInfoInputs.cache
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.AssemblyInfo.cs
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.csproj.CoreCompileInputs.cache
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.sourcelink.json
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.dll
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\refint\Shared.dll
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\Shared.pdb
+E:\projects\Api\Task Management\Shared\obj\Debug\net9.0\ref\Shared.dll

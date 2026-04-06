@@ -1,0 +1,6 @@
+@PresentationUI_HostAddress = http://localhost:5191
+
+# GET {{PresentationUI_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###

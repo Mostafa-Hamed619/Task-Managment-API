@@ -1,0 +1,12 @@
+E:\projects\Api\Task Management\Domain\bin\Debug\net9.0\Domain.deps.json
+E:\projects\Api\Task Management\Domain\bin\Debug\net9.0\Domain.dll
+E:\projects\Api\Task Management\Domain\bin\Debug\net9.0\Domain.pdb
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.dll
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\refint\Domain.dll
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\Domain.pdb
+E:\projects\Api\Task Management\Domain\obj\Debug\net9.0\ref\Domain.dll
